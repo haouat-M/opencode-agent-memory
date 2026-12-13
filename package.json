@@ -1,0 +1,22 @@
+{
+  "name": "opencode-agent-memory",
+  "version": "1.0.0",
+  "description": "Permanent UTF-8 JSONL learning memory bank for AI agents with search, tags, and automatic secret redaction (zero external dependencies).",
+  "files": [
+    "scripts/memory_bank.py",
+    "install.ps1",
+    "README.md"
+  ],
+  "scripts": {
+    "stats": "python scripts/memory_bank.py stats",
+    "test": "python -m unittest discover -s tests -v"
+  },
+  "keywords": [
+    "opencode",
+    "agent-memory",
+    "learning-log",
+    "jsonl",
+    "utf8"
+  ],
+  "license": "MIT"
+}
